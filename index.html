@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Jarvis</title>
+
+  <!-- This links the manifest so the browser knows this is an installable app -->
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#0a0a0f" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="app">
+    <h1>JARVIS</h1>
+
+    <!-- Where the conversation (you <-> assistant) gets printed -->
+    <div id="conversation"></div>
+
+    <!-- Status text: "Listening...", "Thinking...", "Ready" -->
+    <p id="status">Ready</p>
+
+    <!-- The big mic button — tap to talk -->
+    <button id="micBtn">🎤</button>
+
+    <!-- Hidden file input, triggered by an "upload" voice command or button -->
+    <input type="file" id="fileInput" style="display:none" />
+
+    <div id="controls">
+      <button id="uploadBtn">Upload File</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
